@@ -53,15 +53,20 @@ Here is the folder structure of this app.
       |--- canvas/
       |--- about.tsx
       |--- banner.tsx
+      |--- capabilities.tsx
       |--- contact.tsx
+      |--- education.tsx
       |--- experience.tsx
-      |--- feedbacks.tsx
       |--- footer.tsx
       |--- hero.tsx
       |--- index.ts
+      |--- languages.tsx
       |--- loader.tsx
       |--- navbar.tsx
+      |--- resume-cta.tsx
+      |--- strengths.tsx
       |--- tech.tsx
+      |--- value-cards.tsx
       |--- works.tsx
     |-- constants/
       |--- index.ts
@@ -82,11 +87,12 @@ Here is the folder structure of this app.
   |- bun.lock
   |- index.html
   |- netlify.toml
+  |- package-lock.json
   |- package.json
   |- postcss.config.cjs
+  |- Sports_Participant_Score_Management.xlsx
   |- tailwind.config.ts
   |- tsconfig.json
-  |- tsconfig.tsbuildinfo
   |- vite.config.ts
 ```
 <!--- FOLDER_STRUCTURE_END --->
